@@ -1,0 +1,6 @@
+{
+  "name": "SignalFeed",
+  "description": "A personalized morning intelligence feed focusing on delivering clean, context-rich briefs, deep historical insights, and interactive AI Q&A analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
